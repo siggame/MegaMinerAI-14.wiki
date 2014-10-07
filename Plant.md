@@ -1,3 +1,5 @@
+### Attributes
+
 - **x** - The x position of the Plant
 
 - **y** - The y position of the Plant
@@ -19,3 +21,13 @@
 - **baseStrength** - The default strength value of this plant. The strength will be base strength if no buffs nor debuffs are acting upon the plant.
 
 - **maxStrength** - The maximum strength value this plant can ever achieve.
+
+- **uprootsLeft** - The number of uproots this plant has left.
+
+- **maxUproots** - The maximum number of uproots this plant can perform per turn.
+
+### Functionality
+- **radiate(x, y)** - Perform a plant operation (attacking, soaking, healing, etc.) on the given location
+- **uproot(x, y)** - Attempt to uproot your plant to a nearby location. NOTE: The plant can only uproot and replant within the range of a single SPAWNER plant.
+
+### Misc 
