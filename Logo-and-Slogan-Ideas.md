@@ -1,1 +1,3 @@
-Put your logo and slogan ideas here.
+### Logos
+
+### Slogans
