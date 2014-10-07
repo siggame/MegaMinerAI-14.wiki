@@ -1,3 +1,3 @@
 ##### Player
-* spores
-..* The resource to create new plants. 
+- spores
+    - The resource to create new plants.
