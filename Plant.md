@@ -1,9 +1,7 @@
 ##### Plant
-- x
-    - The x position of the Plant
+- **x** - The x position of the Plant
 
-- y
-    - The y position of the Plant
+- **y** - The y position of the Plant
 
 - owner
     - The owner of the plant. Owner 0 -> Player 1, Owner 1 -> Player 2
