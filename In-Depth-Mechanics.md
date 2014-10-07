@@ -1,4 +1,4 @@
--[[Player]]
--[[Plant]]
--[[Mutation]]
--[[Mutation Types]]
+- [[Player]]
+- [[Plant]]
+- [[Mutation]]
+- [[Mutation Types]]
