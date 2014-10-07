@@ -4,6 +4,7 @@
 
 - y
     - The y position of the Plant
+
 - owner
     - The owner of the plant. Owner 0 -> Player 1, Owner 1 -> Player 2
 - mutation
