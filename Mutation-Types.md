@@ -22,4 +22,5 @@
 
 ### [Titan](http://en.wikipedia.org/wiki/Amorphophallus_titanum)
 - AoE Debuff
+- Can effect the soaker
 - Previously AoE Suicide Damage
