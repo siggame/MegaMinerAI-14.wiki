@@ -2,3 +2,4 @@
 - [[Plant]]
 - [[Mutation]]
 - [[Mutation Types]]
+- [[Buffs]]
