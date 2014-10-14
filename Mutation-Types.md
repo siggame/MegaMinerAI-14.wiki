@@ -6,7 +6,7 @@
 ### Choker
 - Strength increases attack damage
 
-### Spawner
+### Spawner ([Dandelion](http://en.wikipedia.org/wiki/Taraxacum))
 - No Strength
 
 ### Soaker
