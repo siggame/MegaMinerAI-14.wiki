@@ -7,7 +7,7 @@
 ## Marketing
 - [[Logo and Slogan Ideas]]
 
-# Developer Meetings
+## Developer Meetings
 - [[9-15-14]]
 - [[9-22-14]]
 - [[9-29-14]]
