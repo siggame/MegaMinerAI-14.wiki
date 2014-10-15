@@ -6,5 +6,9 @@ _Trey Nickelsen_
 
 ### Slogans
 - Bifurcating Arborescence
-- When natural selection meets Chernobyl
-- Chernobyl Mutations
+
+### Slogan Topic Ideas
+- Tree data structures
+- Accessors and **Mutators**
+- Evolutionary Algorithms
+- Memory Corruption
