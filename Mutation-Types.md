@@ -1,18 +1,18 @@
-### Mother
+### Mother ([Texas Blueweed](http://www.bamertseed.com/images/forbs/Texas-Blueweed.jpg))
 - No Strength
 
 -
 
-### Choker
+### Choker ([Bindweed](http://en.wikipedia.org/wiki/Convolvulaceae))
 - Strength increases attack damage
 
 ### Spawner ([Dandelion](http://en.wikipedia.org/wiki/Taraxacum))
 - No Strength
 
-### Soaker
+### Soaker ([Moss](http://en.wikipedia.org/wiki/Moss))
 - Sitting in pool increases strength [storage]
 
-### [Tumbleweed](http://en.wikipedia.org/wiki/Tumbleweed)
+### [Bumbleweed](http://en.wikipedia.org/wiki/Africanized_bee)
 - Medic [lowers rads]
 - Strength increases heal amount
 - Can move without needing a Spawner in range.
