@@ -11,6 +11,10 @@ _Trey Nickelsen_
 
 ### Slogans
 - Bifurcating Arborescence
+- Our game is so good you're gonna want to plant yourself in front of your computer to play it!
+- Our game is so fun you're gonna soil yourself!
+- Leaf it to us to make a great game!
+- 
 
 ### Slogan Topic Ideas
 - Tree data structures
