@@ -17,6 +17,8 @@ _Trey Nickelsen_
 - Turns out nuclear waste DOES give plants superpowers!
 - You're gonna wish you recycled that soda can...
 - Nature strikes back!
+- Come root for your favorite AI!
+- SIG-Game: Putting the petal to the metal since 2008
 
 ### Slogan Topic Ideas
 - Tree data structures
