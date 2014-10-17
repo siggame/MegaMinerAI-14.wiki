@@ -9,6 +9,8 @@
 
 ### Soaker ([Moss](http://en.wikipedia.org/wiki/Moss))
 - Sitting in pool increases strength [storage]
+- Does not take damage from pools
+- Radiate causes buff on allied plant
 
 ### [Bumbleweed](http://en.wikipedia.org/wiki/Africanized_bee)
 - Medic [lowers rads]
