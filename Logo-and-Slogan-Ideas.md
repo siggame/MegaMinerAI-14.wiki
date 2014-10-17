@@ -6,7 +6,7 @@ _Trey Nickelsen_
 
 **TriLeaf
 _Trey Nickelsen_
-![TriLeaf](http://i.imgur.com/PU8u7SU.png)
+![TriLeaf](http://i.imgur.com/vRqnsRX.png)
 
 ### Slogans
 - Bifurcating Arborescence
