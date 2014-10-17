@@ -1,8 +1,6 @@
 ### Mother ([Texas Blueweed](http://www.bamertseed.com/images/forbs/Texas-Blueweed.jpg))
 - No Strength
 
--
-
 ### Choker ([Bindweed](http://en.wikipedia.org/wiki/Convolvulaceae))
 - Strength increases attack damage
 
