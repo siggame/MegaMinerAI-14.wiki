@@ -19,6 +19,8 @@ _Trey Nickelsen_
 - Nature strikes back!
 - Come root for your favorite AI!
 - SIG-Game: Putting the petal to the metal since 2008
+- Plants is so good you will bark your approval
+- These plants barked up the wrong tree...
 
 ### Slogan Topic Ideas
 - Tree data structures
