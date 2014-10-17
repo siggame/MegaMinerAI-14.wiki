@@ -24,3 +24,6 @@
 - AoE Debuff
 - Can effect the soaker
 - Previously AoE Suicide Damage
+
+### Toxic Pool
+- Range determines size
