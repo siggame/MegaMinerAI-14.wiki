@@ -6,4 +6,4 @@ Buffs affect the base-strength of a plant
 
 When a plant is in a toxic pool, it gets a buff.
 
-Some plants (Aralia) can cause a debuff on enemy plants.
+Some plants (Titan) can cause a debuff on enemy plants.
