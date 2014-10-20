@@ -32,6 +32,7 @@ _Gary Warren_
 - Nature strikes back!
 - GIT REKT SHRUBS!
 - Plants. Throwing a wrench in nature.
+- The small plants are just as good if you know how to use them.
 - WTF? (What The Ficus?)
 - Plants. Who knew they were so cut throat?
 - Come root for your favorite AI!
