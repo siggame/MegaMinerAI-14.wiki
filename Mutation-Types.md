@@ -24,7 +24,7 @@
 - Can move without needing a Spawner in range.
 
 ### [Aralia](http://en.wikipedia.org/wiki/Aralia_elata)
-- Strength increases attack damage
+- Strength increases attack range
 
 ### [Titan](http://en.wikipedia.org/wiki/Amorphophallus_titanum)
 - All enemy plants within this plant's range are debuffed
