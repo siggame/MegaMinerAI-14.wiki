@@ -34,7 +34,7 @@ _Garrett Jack_
 - Turns out nuclear waste DOES give plants superpowers!
 - You're gonna wish you recycled that soda can...
 - Nature strikes back!
-- GIT REKT SHRUBS!
+- [GIT REKT SHRUBS!](https://www.youtube.com/watch?v=oVoZymPEMQI)
 - Plants. Throwing a wrench in nature.
 - The small plants are just as good if you know how to use them.
 - Branch out and Dominate.
