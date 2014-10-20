@@ -16,6 +16,12 @@ _Peter Nahn_
 _Trey Nickelsen_
 
 ![TriLeaf](http://i.imgur.com/vRqnsRX.png)
+
+**Mushroom Cloud**
+_Gary Warren_
+![Mushroom Cloud](http://i.imgur.com/qyulnRg.jpg)
+
+
 ### Slogans
 - Bifurcating Arborescence
 - Our game is so good you're gonna want to plant yourself in front of your computer to play it!
