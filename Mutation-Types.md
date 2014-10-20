@@ -12,9 +12,11 @@
 - No Strength
 
 ### Soaker ([Moss](http://en.wikipedia.org/wiki/Moss))
-- Sitting in pool increases strength [storage]
+- Sitting in pool increases strength
 - Soaker does not take damage from pools
 - Radiate causes buff on allied plant
+- Higher strength gives larger buff
+- Cannot radiate/buff another soaker
 
 ### [Bumbleweed](http://en.wikipedia.org/wiki/Africanized_bee)
 - Medic (radiate lowers an allied plant's rads)
