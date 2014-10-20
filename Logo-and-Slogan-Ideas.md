@@ -21,6 +21,8 @@ _Trey Nickelsen_
 - SIG-Game: Putting the petal to the metal since 2008
 - Plants is so good you will bark your approval
 - These plants barked up the wrong tree...
+- Come reap the competition!
+- Cultivate the best, irradiate the rest!
 
 ### Slogan Topic Ideas
 - Tree data structures
