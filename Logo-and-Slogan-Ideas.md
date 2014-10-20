@@ -7,11 +7,15 @@ _Trey Nickelsen_
 
 ![Venus](http://i600.photobucket.com/albums/tt81/Tarnasa/PlantsLogo-Venus-Small_zps7e1b148f.png)
 
+**TreeRoot**
+_Peter Nahn_
+
+![TreeRoot](http://i.imgur.com/zdqyEqW.jpg)
+
 **TriLeaf**
 _Trey Nickelsen_
 
 ![TriLeaf](http://i.imgur.com/vRqnsRX.png)
-
 ### Slogans
 - Bifurcating Arborescence
 - Our game is so good you're gonna want to plant yourself in front of your computer to play it!
