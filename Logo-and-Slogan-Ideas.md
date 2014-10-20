@@ -21,6 +21,9 @@ _Trey Nickelsen_
 _Gary Warren_
 ![Mushroom Cloud](http://i.imgur.com/qyulnRg.jpg)
 
+**Trefoil**
+_Garrett Jack_
+![Trefoil](https://plus.google.com/u/0/photos/101622241862816940082/albums/6072314727257176993/6072314728108250450?pid=6072314728108250450&oid=101622241862816940082)
 
 ### Slogans
 - Bifurcating Arborescence
