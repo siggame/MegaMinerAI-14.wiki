@@ -12,7 +12,7 @@
 
 - **maxRads** - The point at which if rads > maxRads, the plant dies.
 
-- **range** - The reach of the plant's vines. The distance from the center the plant can interact with other plants.
+- **range** - The reach of the plant's vines. The distance from the center the plant can interact with other plants.  (Can interact if the distance between the plant's centers at most the interacting plant's range)
 
 - **strength** - The strength of the plant. This value determines how effective the plant is at attacking, healing, soaking, buffing, etc.
 
@@ -27,7 +27,7 @@
 - **maxUproots** - The maximum number of uproots this plant can perform per turn.
 
 ### Functionality
-- **radiate(x, y)** - Perform a plant operation (attacking, soaking, healing, etc.) on the given location
-- **uproot(x, y)** - Attempt to uproot your plant to a nearby location. NOTE: The plant can only uproot and replant within the range of a single SPAWNER plant.
+- **radiate(x, y)** - Perform a plant operation (attacking, buffing, healing, etc.) on the plant at the given location
+- **uproot(x, y)** - Attempt to uproot your plant to a nearby location. NOTE: The plant can only uproot and replant within the range of a single SPAWNER plant (except the bumbleweed).
 
 ### Misc 
