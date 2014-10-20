@@ -1,4 +1,7 @@
 ## Logos
+**Leaf**
+_Russley Shaw_
+![Leaf](http://i.imgur.com/ph8LW7O.png)
 **Venus**
 _Trey Nickelsen_
 
