@@ -23,7 +23,8 @@ _Gary Warren_
 
 **Trefoil**
 _Garrett Jack_
-![Trefoil](https://plus.google.com/u/0/photos/101622241862816940082/albums/6072314727257176993/6072314728108250450?pid=6072314728108250450&oid=101622241862816940082)
+![Plants_Trefoil](http://i.imgur.com/NSBuEBD.jpg?1)
+
 
 ### Slogans
 - Bifurcating Arborescence
