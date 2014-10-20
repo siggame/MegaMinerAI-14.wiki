@@ -30,6 +30,7 @@ _Trey Nickelsen_
 - These plants barked up the wrong tree...
 - Come reap the competition!
 - Cultivate the best, irradiate the rest!
+- Plant, Grow, Radiate, Segfault
 
 ### Slogan Topic Ideas
 - Tree data structures
