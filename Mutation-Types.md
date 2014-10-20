@@ -28,9 +28,12 @@
 
 ### [Titan](http://en.wikipedia.org/wiki/Amorphophallus_titanum)
 - All enemy plants within this plant's range are debuffed
+- The amount of debuff is currently given by a global constant (not the strength)
 - Can effect the soaker
 
 ### [Toxic Pool](http://i.imgur.com/ZHkQmBb.png)
+- All plants besides the soaker take damage when in a pool (this amount is given by a global constant)
+- All plants gain strength when in a pool (this amount is given by a global constant)
 - Range determines radius
 - Strength determines amount left
 - When strength reaches 0, the toxic pool disappears
