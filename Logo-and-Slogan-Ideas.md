@@ -31,6 +31,7 @@ _Gary Warren_
 - You're gonna wish you recycled that soda can...
 - Nature strikes back!
 - GIT REKT SHRUBS!
+- Plants. Throwing a wrench in nature.
 - WTF? (What The Ficus?)
 - Plants. Who knew they were so cut throat?
 - Come root for your favorite AI!
