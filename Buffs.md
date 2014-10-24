@@ -8,3 +8,5 @@ When a plant is in a toxic pool, it gets a buff.
 
 - The Titan can cause a debuff on enemy plants.
 - The Soaker can give a buff to allied plants.
+
+Buffs are applied at the beginning of the plant's owner's turn
