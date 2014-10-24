@@ -38,3 +38,4 @@
 - Strength determines amount left
 - When strength reaches 0, the toxic pool disappears
 - Has an Owner of 2
+- Strength decreases by 1 each turn for each plant sitting in its range
