@@ -3,6 +3,7 @@
 ## Game
 - [[Game Description]]
 - [[In-Depth Mechanics]]
+- [[Default Global Variable]]
 
 ## Marketing
 - [[Logo and Slogan Ideas]]
