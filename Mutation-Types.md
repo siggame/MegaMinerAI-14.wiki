@@ -37,3 +37,4 @@
 - Range determines radius
 - Strength determines amount left
 - When strength reaches 0, the toxic pool disappears
+- Has an Owner of 2
