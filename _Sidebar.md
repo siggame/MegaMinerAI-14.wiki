@@ -1,6 +1,8 @@
 **Game**
+- [[Default Global Variable]]
 - [[Game Description]]
 - [[In-Depth Mechanics]]
+- [[Unit Stats]]
 
 **Marketing**
 - [[Logo and Slogan Ideas]]
