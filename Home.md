@@ -1,10 +1,11 @@
 # MegaMinerAI 14: Plants
 
 ## Game
+- [[Default Global Variable]]
 - [[Game Description]]
 - [[In-Depth Mechanics]]
 - [[Unit Stats]]
-- [[Default Global Variable]]
+
 
 ## Marketing
 - [[Logo and Slogan Ideas]]
