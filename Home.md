@@ -3,6 +3,7 @@
 ## Game
 - [[Game Description]]
 - [[In-Depth Mechanics]]
+- [[Unit Stats]]
 - [[Default Global Variable]]
 
 ## Marketing
