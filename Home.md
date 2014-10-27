@@ -1,7 +1,7 @@
 # MegaMinerAI 14: Plants
 
 ## Game
-- [[Default Global Variable]]
+- [[Default Global Variables]]
 - [[Game Description]]
 - [[In-Depth Mechanics]]
 - [[Unit Stats]]
