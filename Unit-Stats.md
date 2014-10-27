@@ -1,5 +1,3 @@
-#Unit Stats
-
 |Mutation | # | minStrength | Strength | MaxStrength | range | maxRads | maxRadiates | maxUproots |  
 |---------|------------|-------------|----------|-------------|-------|---------|-------------|------------|
 Mother |0|N/A|N/A|N/A|150|100|N/A|N/A
