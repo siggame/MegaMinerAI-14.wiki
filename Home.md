@@ -11,6 +11,7 @@
 - [[Logo and Slogan Ideas]]
 
 ## Developer Meetings
+- [[10-27-14]]
 - [[10-20-14]]
 - [[10-13-14]]
 - [[10-6-14]]
