@@ -1,4 +1,3 @@
-# Default Global Variables
 ##Globals for self.""
            mapWidth = 5000  
           mapHeight = 5000  
