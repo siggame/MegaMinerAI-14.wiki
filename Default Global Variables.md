@@ -9,7 +9,7 @@
     bumbleweedSpeed = 75  
           sporeRate = 10  
           maxSpores = 500  
-         turnNumber = Max value = 499
+         turnNumber = 0-499
 
 **Updated 10/30/2014 all values subject to balancing**
 
