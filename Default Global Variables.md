@@ -6,7 +6,10 @@
          poolDamage = 10  
         titanDebuff = 2  
            playerID = [0,1]    
-    bumbleweedSpeed = 300  
+    bumbleweedSpeed = 75  
+          sporeRate = 10  
+          maxSpores = 500  
          turnNumber = Max value = 499
 
-**Updated 10/24/2014 all values subject to balancing**
+**Updated 10/30/2014 all values subject to balancing**
+
