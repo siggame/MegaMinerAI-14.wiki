@@ -5,6 +5,7 @@
 * Password: showm3theg00ds
 
 Linux: http://download.megaminerai.com:8080/devs/visualizers/plants/linux/
+PythonVisualizer Windows Executable: https://www.dropbox.com/s/5ddwi1t89rh5p6v/pyvis.zip?dl=0
 
 ## Game
 - [[Default Global Variables]]
