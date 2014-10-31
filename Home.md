@@ -1,9 +1,8 @@
 # MegaMinerAI 14: Plants
 
 ## Visualizer
-Username: SIGGameDev
-
-Password: showm3theg00ds
+* Username: SIGGameDev
+* Password: showm3theg00ds
 
 Linux: http://download.megaminerai.com:8080/devs/visualizers/plants/linux/
 
