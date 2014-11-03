@@ -1,6 +1,6 @@
 ##Globals for self.""
-           mapWidth = 5000  
-          mapHeight = 5000  
+           mapWidth = 2048 
+          mapHeight = 1024  
           maxPlants = 300  
            poolBuff = 5  
          poolDamage = 10  
