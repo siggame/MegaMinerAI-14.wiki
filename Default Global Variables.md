@@ -11,5 +11,5 @@
           maxSpores = 500  
          turnNumber = 0-499
 
-**Updated 10/30/2014 all values subject to balancing**
+**Updated 11/2/2014 all values subject to balancing**
 
