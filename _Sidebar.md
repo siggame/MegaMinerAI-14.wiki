@@ -6,6 +6,7 @@
 
 **Marketing**
 - [[Logo and Slogan Ideas]]
+- [[Classroom Pitch]]
 
 **Minutes**
 - [[10-27-14]]
