@@ -16,6 +16,7 @@ PythonVisualizer Windows Executable: https://www.dropbox.com/s/5ddwi1t89rh5p6v/p
 
 ## Marketing
 - [[Logo and Slogan Ideas]]
+- [[Classroom Pitch]]
 
 ## Developer Meetings
 - [[10-27-14]]
