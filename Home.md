@@ -19,6 +19,7 @@ PythonVisualizer Windows Executable: https://www.dropbox.com/s/5ddwi1t89rh5p6v/p
 - [[Classroom Pitch]]
 
 ## Developer Meetings
+- [[11-17-14]]
 - [[10-27-14]]
 - [[10-20-14]]
 - [[10-13-14]]
