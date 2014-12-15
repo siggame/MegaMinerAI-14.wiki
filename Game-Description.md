@@ -1,7 +1,11 @@
 ### Plot
-The year is 1986. Scores of people have fallen ill. Evacuations are underway. The world stands aghast: Chernobyl has occurred. It may be years before the full effects can even hoped to be grasped.
+You lived in a place the scientists called “the lab”. You didn't really understand it, but you liked the scientists. They always gave you water and found new music for you. They said something about making you able to 'reactively fertilize with various radioresistant plants to facilitate irradiated zone decontamination.' You weren't sure exactly what they meant, but they thought it was important, and you were happy to be able  to do something for them. And then there was a light.
 
-But none of that matters to you! You are a simple weed, and you have bigger concerns than the horrible death and destruction surrounding your garden. In fact, besides your own newfound sentience, there's only one other effect of the nuclear fallout that you really care about: there's another newly sentient weed breathing your fallout-saturated air. And he's/she's/it's sitting in _your_ garden. As the world around you struggles to come to terms with the horror that is Chernobyl, you and your weed enemy must spawn armies of weed underlings to wage war over a four- by six-foot patch of dirt. But it's your four- by six-foot patch of dirt, dang it.
+When you orient yourself, the lab is gone. The scientists are gone.  Your roots can't feel your normal hydroponic solution. And the heat is unlike anything you've ever felt. As your stem pans about, your chloroplasts show you pools that feel like the 'radiation' the scientists would sometimes use in the lab. It burns with an intensity that the scientists had never used on you.
+
+You aren't sure what has become of your world. This is something new, something harsh and lonely. You briefly think back to the “fertilization” thing. The scientists always seemed happy when you did it. Maybe if you bud off now, the scientists will see all your sprouts and be pleased and come back for you.
+
+Just then you lay your chloroplasts on some monster. Some grotesque plant creature. And it seems to be flowering. A fear runs through your hypocotyl. Is it going to fertilize better than you? Will the scientists notice it more than you and take it away rather than you? You ready your stamen, knowing what you'll need to do. 
 
 ## Objectives
 1. A victory occurs when the enemy's Mother Weed is killed. 
